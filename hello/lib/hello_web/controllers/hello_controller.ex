@@ -1,5 +1,10 @@
+# hello/lib/hello_web/controllers/hello_controller.ex
 defmodule HelloWeb.HelloController do
   use HelloWeb, :controller
+
+  def index(conn, _params) do
+    redirect(conn, to: "/saudacao/pt/lucas")
+  end
 
   def saudacao(conn, %{"lang" => "pt", "name" => name}) do
     render(conn, :saudacao, greeting: "Olá", name: name)

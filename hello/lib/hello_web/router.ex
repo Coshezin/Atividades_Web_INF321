@@ -17,7 +17,7 @@ defmodule HelloWeb.Router do
   scope "/", HelloWeb do
     pipe_through :browser
 
-    get "/", PageController, :home
+    get "/", HelloController, :index
     get "/saudacao/:lang/:name", HelloController, :saudacao
   end
 
