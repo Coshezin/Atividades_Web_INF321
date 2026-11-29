@@ -1,0 +1,23 @@
+<Layouts.app flash={@flash}>
+  <div class="page-header">
+    <h1 class="page-title">Showing User</h1>
+    <.link navigate={~p"/users"} class="back-link">
+      &larr; Voltar para usuários
+    </.link>
+  </div>
+
+  <div class="card">
+    <div class="card-body">
+      <dl class="detail-list">
+        <div class="detail-row">
+          <dt class="detail-label">Usuário:</dt>
+          <dd class="detail-value"><.user user={@user} /></dd>
+        </div>
+        <div class="detail-row">
+          <dt class="detail-label">Username:</dt>
+          <dd class="detail-value text-muted">@{@user.username}</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</Layouts.app>

@@ -1,0 +1,32 @@
+<Layouts.app flash={@flash}>
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Listing Users</h1>
+      <p class="page-subtitle">Usuários cadastrados no contexto Accounts.</p>
+    </div>
+    <span class="badge">{length(@users)} usuários</span>
+  </div>
+
+  <div class="card">
+    <div class="table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Usuário</th>
+            <th>Username</th>
+            <th class="col-actions">Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr :for={user <- @users}>
+            <td><.user user={user} /></td>
+            <td class="text-muted">@{user.username}</td>
+            <td class="col-actions">
+              <.link navigate={~p"/users/#{user.id}"}>View</.link>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</Layouts.app>

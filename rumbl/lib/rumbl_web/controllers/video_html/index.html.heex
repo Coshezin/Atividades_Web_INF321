@@ -1,0 +1,45 @@
+<Layouts.app flash={@flash}>
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Todos os Vídeos</h1>
+      <p class="page-subtitle">
+        Catálogo de vídeos disponíveis na plataforma Rumbl.
+      </p>
+    </div>
+    <span class="badge">{length(@videos)} vídeos</span>
+  </div>
+
+  <div class="card">
+    <div class="table-wrapper">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th class="col-id">ID</th>
+            <th>Título</th>
+            <th>URL</th>
+            <th class="col-actions">Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr :for={video <- @videos}>
+            <td class="col-id">{video.id}</td>
+            <td><strong>{video.title}</strong></td>
+            <td>
+              <a
+                href={video.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="url-link"
+              >
+                {video.url}
+              </a>
+            </td>
+            <td class="col-actions">
+              <.link navigate={~p"/videos/#{video.id}"}>Ver</.link>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</Layouts.app>

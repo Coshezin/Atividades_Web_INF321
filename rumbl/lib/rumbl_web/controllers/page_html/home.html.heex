@@ -1,0 +1,17 @@
+<Layouts.app flash={@flash}>
+  <section class="hero">
+    <h1 class="hero-title">
+      {gettext("Welcome to %{name}!", name: "Rumbl.io")}
+    </h1>
+    <p class="hero-subtitle">Rumbl out loud.</p>
+
+    <div class="hero-actions">
+      <.link navigate={~p"/videos"} class="btn btn-primary">
+        Ver Vídeos
+      </.link>
+      <.link navigate={~p"/users"} class="btn btn-secondary">
+        Ver Usuários
+      </.link>
+    </div>
+  </section>
+</Layouts.app>

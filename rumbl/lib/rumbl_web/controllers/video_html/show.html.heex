@@ -1,0 +1,52 @@
+<Layouts.app flash={@flash}>
+  <div class="page-header">
+    <h1 class="page-title">Vídeo {@video.id}</h1>
+    <.link navigate={~p"/videos"} class="back-link">
+      &larr; Voltar para Todos os Vídeos
+    </.link>
+  </div>
+
+  <div class="card">
+    <div class="card-body">
+      <dl class="detail-list">
+        <div class="detail-row">
+          <dt class="detail-label">ID:</dt>
+          <dd class="detail-value">{@video.id}</dd>
+        </div>
+        <div class="detail-row">
+          <dt class="detail-label">Título:</dt>
+          <dd class="detail-value">{@video.title}</dd>
+        </div>
+        <div class="detail-row">
+          <dt class="detail-label">URL:</dt>
+          <dd class="detail-value">
+            <a
+              href={@video.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="url-link"
+            >
+              {@video.url}
+            </a>
+          </dd>
+        </div>
+      </dl>
+
+      <a
+        href={@video.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="video-preview"
+      >
+        <span class="play-button" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+        </span>
+        <span class="video-preview-caption">
+          Assistir "{@video.title}" em {display_url(@video)}
+        </span>
+      </a>
+    </div>
+  </div>
+</Layouts.app>
