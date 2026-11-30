@@ -9,18 +9,18 @@ defmodule Rumbl.Multimedia do
     [
       %Video{
         id: "1",
-        title: "Elixir Conf Keynote",
-        url: "https://www.youtube.com/watch?v=9Q6sLbz37gk"
+        title: "Celeste OST",
+        url: "https://youtu.be/iKnwVvXkWq0?list=RDiKnwVvXkWq0"
       },
       %Video{
         id: "2",
-        title: "Phoenix 1.8 Features",
-        url: "https://www.youtube.com/watch?v=Z8l_222h6E8"
+        title: "Minecraft OST",
+        url: "https://youtu.be/EZsjkfWQ2Vs?list=PLQ_cFX9ZVxtNVlC2dqq0YtLyM_Kdc4zCQ"
       },
       %Video{
         id: "3",
-        title: "Programação Funcional com Elixir",
-        url: "https://www.youtube.com/watch?v=lxYFOM3UJzo"
+        title: "Hollow Knight OST",
+        url: "https://youtu.be/MJDn70jh1V0?list=RDMJDn70jh1V0"
       }
     ]
   end

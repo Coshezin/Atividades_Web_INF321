@@ -6,8 +6,9 @@ defmodule RumblWeb.VideoControllerTest do
     response = html_response(conn, 200)
 
     assert response =~ "Todos os Vídeos"
-    assert response =~ "Elixir Conf Keynote"
-    assert response =~ "Phoenix 1.8 Features"
+    assert response =~ "Celeste OST"
+    assert response =~ "Minecraft OST"
+    assert response =~ "Hollow Knight OST"
     assert response =~ ~p"/videos/1"
   end
 
@@ -16,8 +17,8 @@ defmodule RumblWeb.VideoControllerTest do
     response = html_response(conn, 200)
 
     assert response =~ "Vídeo 1"
-    assert response =~ "Elixir Conf Keynote"
-    assert response =~ "https://www.youtube.com/watch?v=9Q6sLbz37gk"
+    assert response =~ "Celeste OST"
+    assert response =~ "https://youtu.be/iKnwVvXkWq0?list=RDiKnwVvXkWq0"
   end
 
   test "GET /videos/:id returns 404 when video does not exist", %{conn: conn} do
